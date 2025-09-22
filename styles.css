@@ -1,0 +1,63 @@
+.bar {
+	width: 100%;
+	border: solid 1px black;
+	border-radius: 999px;
+	overflow: hidden;
+	margin-bottom: 50px;
+}
+.blue {
+	background-color: blue;
+	width: 25%;
+	height: 100%;
+	color: white;
+	text-align: center;
+	display: inline-block;
+}
+.red {
+	background-color: red;
+	width: 10%;
+	height: 100%;
+	color: white;
+	text-align: center;
+	display: inline-block;
+	margin-left: -4px;
+}
+.green {
+	background-color: green;
+	width: 30%;
+	height: 100%;
+	color: white;
+	text-align: center;
+	display: inline-block;
+	margin-left: -4px;
+}
+.bar2 {
+	border: solid 1px black;
+	overflow: hidden;
+	margin-bottom: 50px;
+	height: 300px;
+	width: max-content;
+}
+.blue2 {
+	background-color: blue;
+	height: 25%;
+	color: white;
+	text-align: center;
+	display: inline-block;
+}
+.red2 {
+	background-color: red;
+	height: 10%;
+	color: white;
+	text-align: center;
+	display: inline-block;
+	margin-left: -4px;
+}
+.green2 {
+	background-color: green;
+	height: 30%;
+	color: white;
+	text-align: center;
+	display: inline-block;
+	margin-left: -4px;
+}
